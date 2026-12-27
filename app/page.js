@@ -126,7 +126,7 @@ export default function Home() {
             {content.nav.map((item, index) => (
               <a
                 key={item}
-                href={["#", "#about", "#services", "#doctors", "#contact"][index]}
+                href={["/", "/about", "/#services", "/doctors", "/contact"][index]}
                 onClick={() => setMenuOpen(false)}
               >
                 {item}
