@@ -1,7 +1,7 @@
-
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -9,6 +9,9 @@ export default function Home() {
   const [submitted, setSubmitted] = useState(false);
 
   const en = language === "EN";
+
+  // Üst menüdeki bağlantıların gerçek sayfa adresleri
+  const navPaths = ["/", "/about", "/#services", "/doctors", "/contact"];
 
   const content = {
     nav: en
@@ -124,13 +127,13 @@ export default function Home() {
 
           <nav className={menuOpen ? "nav-links open" : "nav-links"}>
             {content.nav.map((item, index) => (
-              <a
+              <Link
                 key={item}
-                href={["/", "/hakkında", "/#services", "/doktorlar", "/contact"][index]}
+                href={navPaths[index]}
                 onClick={() => setMenuOpen(false)}
               >
                 {item}
-              </a>
+              </Link>
             ))}
           </nav>
 
