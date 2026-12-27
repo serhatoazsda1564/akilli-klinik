@@ -251,37 +251,56 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section about-section" id="about">
-        <div className="container about-grid">
-          <div className="about-image">
-            <img
-              src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900"
-              alt={en ? "Healthcare professionals" : "Sağlık çalışanları"}
-            />
+      
+<section className="section about-section" id="about">
+  <div className="container about-grid">
+    <div className="about-image">
+      <img
+        src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900"
+        alt={en ? "Healthcare professionals" : "Sağlık çalışanları"}
+        loading="lazy"
+      />
 
-            <div className="about-badge">
-              <strong>10+</strong>
-              <span>{en ? "Years of Experience" : "Yıllık Deneyim"}</span>
-            </div>
-          </div>
+      <div className="about-badge">
+        <strong>10+</strong>
+        <span>{en ? "Years of Experience" : "Yıllık Deneyim"}</span>
+      </div>
+    </div>
 
-          <div className="about-content">
-            <span className="eyebrow">{en ? "ABOUT US" : "HAKKIMIZDA"}</span>
-            <h2>{content.about}</h2>
-            <p>{content.aboutText}</p>
+    <div className="about-content">
+      <span className="eyebrow">
+        {en ? "GET TO KNOW US" : "BİZİ TANIYIN"}
+      </span>
 
-            <ul>
-              <li>✓ {en ? "Experienced medical team" : "Deneyimli sağlık ekibi"}</li>
-              <li>✓ {en ? "Modern medical technology" : "Modern tıbbi teknoloji"}</li>
-              <li>✓ {en ? "Patient-focused approach" : "Hasta odaklı yaklaşım"}</li>
-            </ul>
+      <h2>
+        {en ? "Healthcare with a Human Touch" : "Sağlıkta İnsan Odaklı Yaklaşım"}
+      </h2>
 
-            <a href="#contact" className="btn btn-primary">
-              {en ? "Contact Us" : "Bize Ulaşın"} →
-            </a>
-          </div>
-        </div>
-      </section>
+      <p>
+        {en
+          ? "At Smart Clinic, we bring together modern technology and experienced professionals to provide reliable, accessible and patient-focused healthcare."
+          : "Smart Clinic olarak modern teknolojiyi ve deneyimli sağlık ekibimizi bir araya getirerek güvenilir, erişilebilir ve hasta odaklı sağlık hizmetleri sunmayı amaçlıyoruz."}
+      </p>
+
+      <ul>
+        <li>
+          ✓ {en ? "Experienced healthcare professionals" : "Deneyimli sağlık ekibi"}
+        </li>
+        <li>
+          ✓ {en ? "Modern medical technology" : "Modern tıbbi teknoloji"}
+        </li>
+        <li>
+          ✓ {en ? "Patient-focused service" : "Hasta odaklı hizmet anlayışı"}
+        </li>
+      </ul>
+
+      <Link href="/about" className="btn btn-primary">
+        {en ? "Discover Our Clinic" : "Kliniğimizi Tanıyın"} →
+      </Link>
+    </div>
+  </div>
+</section>
+
 
       <section className="section" id="doctors">
         <div className="container">
