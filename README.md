@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏥 Akıllı Klinik
 
-## Getting Started
+**Modern, kullanıcı dostu ve mobil uyumlu sağlık hizmetleri web sitesi.**
 
-First, run the development server:
+Akıllı Klinik, kullanıcıların klinik hizmetlerini inceleyebileceği, doktorları tanıyabileceği ve randevu talebi oluşturabileceği örnek bir sağlık web projesidir.
+
+## 🌐 Proje Özellikleri
+
+- Türkçe ve İngilizce dil desteği
+- Responsive tasarım (Mobil, tablet ve masaüstü)
+- Ana sayfa
+- Hakkımızda sayfası
+- Doktorlarımız sayfası
+- İletişim ve randevu formu
+- Form doğrulama
+- Özel 404 hata sayfası
+- SEO ve yapılandırılmış veri desteği
+- Sitemap, robots.txt ve llms.txt
+- Mobil hamburger menü
+- Lighthouse performans optimizasyonu
+
+## 🛠️ Kullanılan Teknolojiler
+
+- Next.js
+- React
+- JavaScript
+- CSS
+- Git ve GitHub
+- Vercel
+
+## 📁 Sayfalar
+
+| Sayfa | Adres |
+|---|---|
+| Ana Sayfa | `/` |
+| Hakkımızda | `/about` |
+| Doktorlarımız | `/doctors` |
+| İletişim | `/contact` |
+
+## 💻 Yerel Ortamda Çalıştırma
+
+Projeyi bilgisayarınıza indirdikten sonra terminalde:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ardından tarayıcıdan `http://localhost:3000` adresini açabilirsiniz.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 📱 Responsive Tasarım
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Proje 390px mobil, 768px tablet ve 1440px masaüstü ekran boyutlarında test edilmiştir.
 
-## Learn More
+## 🚀 Yayın
 
-To learn more about Next.js, take a look at the following resources:
+Canlı proje bağlantısı: Yayınlandıktan sonra eklenecek.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📌 Not
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Bu proje eğitim ve dönem sonu final projesi kapsamında hazırlanmıştır. İletişim ve randevu formları demo amaçlıdır; gerçek bir sağlık kuruluşuna bağlı değildir.
