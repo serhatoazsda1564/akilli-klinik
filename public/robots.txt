@@ -1,4 +1,5 @@
+
 User-Agent: *
 Allow: /
 
-Sitemap: https://akilliklinik.vercel.app/sitemap.xml
+Sitemap: https://akilli-klinik.vercel.app/sitemap.xml
