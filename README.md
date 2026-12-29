@@ -59,3 +59,4 @@ Canlı proje bağlantısı: Yayınlandıktan sonra eklenecek.
 ## 📌 Not
 
 Bu proje eğitim ve dönem sonu final projesi kapsamında hazırlanmıştır. İletişim ve randevu formları demo amaçlıdır; gerçek bir sağlık kuruluşuna bağlı değildir.
+<!-- Vercel yeni dağıtım testi -->
